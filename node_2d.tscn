@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://4pqund3nukl7"]
+
+[ext_resource type="Script" uid="uid://by0pr46jw6lbw" path="res://Node2d.cs" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://cjqvm1suifq4q" path="res://Gemini_Generated_Image_16aebeda5aa9c211.jpeg" id="2_0e48y"]
+
+[node name="Node2D" type="Node2D" unique_id=1362071471]
+position = Vector2(3, 2)
+script = ExtResource("1_wtcfe")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1911066907]
+modulate = Color(1, 0.984375, 0.984375, 1)
+offset_top = -3.0
+offset_right = 1150.0
+offset_bottom = 646.0
+texture = ExtResource("2_0e48y")
+expand_mode = 1
+
+[node name="Button" type="Button" parent="." unique_id=1966961752]
+offset_left = 475.0
+offset_top = 421.0
+offset_right = 693.0
+offset_bottom = 529.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="." unique_id=1984179776]
+offset_left = 565.0
+offset_top = 354.0
+offset_right = 605.0
+offset_bottom = 377.0
+theme_override_colors/font_color = Color(0.14164281, 1, 0, 1)
+theme_override_font_sizes/font_size = 30
+metadata/_edit_use_anchors_ = true
